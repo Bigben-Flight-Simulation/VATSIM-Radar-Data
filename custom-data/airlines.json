@@ -1431,8 +1431,44 @@
   },
   {
     "icao": "AAR",
-    "name": "Virtual Asiana Airlines",
+    "name": "Hanjin Virtual",
     "callsign": "Asiana",
+    "virtual": true
+  },
+    {
+    "icao": "ABL",
+    "name": "Hanjin Virtual",
+    "callsign": "Air Busan",
+    "virtual": true
+  },
+  {
+    "icao": "AIH",
+    "name": "Hanjin Virtual",
+    "callsign": "Quantum Sky",
+    "virtual": true
+  },
+  {
+    "icao": "ASV",
+    "name": "Hanjin Virtual",
+    "callsign": "Air Seoul",
+    "virtual": true
+  },
+  {
+    "icao": "CRK",
+    "name": "Hanjin Virtual",
+    "callsign": "Bauhinia",
+    "virtual": true
+  },
+  {
+    "icao": "JNA",
+    "name": "Hanjin Virtual",
+    "callsign": "Jin Air",
+    "virtual": true
+  },
+  {
+    "icao": "KAL",
+    "name": "Hanjin Virtual",
+    "callsign": "Korean Air",
     "virtual": true
   },
   {
